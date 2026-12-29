@@ -11,6 +11,7 @@ export default defineConfig({
         getStarted: resolve(import.meta.dirname, 'get-started.html'),
         howItWorks: resolve(import.meta.dirname, 'how-it-works.html'),
         questions: resolve(import.meta.dirname, 'questions.html'),
+        quiz: resolve(import.meta.dirname, 'quiz.html'),
         painSupport: resolve(import.meta.dirname, 'pain-support.html'),
       },
     },
