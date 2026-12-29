@@ -1,6 +1,17 @@
 import { defineConfig } from 'vite'
 import tailwindcss from '@tailwindcss/vite'
+import { resolve } from 'node:path'
 
 export default defineConfig({
   plugins: [tailwindcss()],
+  build: {
+    rolldownOptions: {
+      input: {
+        home: resolve(import.meta.dirname, 'index.html'),
+        getStarted: resolve(import.meta.dirname, 'get-started.html'),
+        howItWorks: resolve(import.meta.dirname, 'how-it-works.html'),
+        painSupport: resolve(import.meta.dirname, 'pain-support.html'),
+      },
+    },
+  },
 })
