@@ -10,6 +10,7 @@ export default defineConfig({
         home: resolve(import.meta.dirname, 'index.html'),
         getStarted: resolve(import.meta.dirname, 'get-started.html'),
         howItWorks: resolve(import.meta.dirname, 'how-it-works.html'),
+        questions: resolve(import.meta.dirname, 'questions.html'),
         painSupport: resolve(import.meta.dirname, 'pain-support.html'),
       },
     },
