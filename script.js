@@ -1,5 +1,3 @@
-import './style.css'
-
 const menuToggle = document.querySelector('#menu-toggle')
 const siteMenu = document.querySelector('#site-menu')
 
