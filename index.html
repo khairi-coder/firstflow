@@ -55,28 +55,15 @@
       </section>
 
       <section id="question-helper" class="px-4 pb-12 sm:px-6 sm:pb-16 lg:px-8">
-        <div class="mx-auto max-w-6xl rounded-3xl border border-white/70 bg-white/35 p-6 sm:p-8">
+        <div class="mx-auto flex max-w-6xl flex-col gap-5 rounded-3xl border border-white/70 bg-white/35 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
           <div class="flex items-start gap-4">
             <span class="grid size-12 shrink-0 place-items-center rounded-2xl bg-flow-cream text-xl" aria-hidden="true">✨</span>
             <div>
-              <h2 class="text-xl font-extrabold text-flow-ink sm:text-2xl">Ask FirstFlow</h2>
-              <p class="mt-1 max-w-2xl leading-7 text-rose-950/80">Ask a period-related question. The AI runs on your device, does not send your question to a server, and does not save it.</p>
+              <h2 class="text-xl font-extrabold text-flow-ink sm:text-2xl">Have a question?</h2>
+              <p class="mt-1 max-w-xl leading-7 text-rose-950/80">Explore our clear guides or talk with someone you trust.</p>
             </div>
           </div>
-          <form id="question-form" class="mt-6">
-            <label for="question-input" class="block text-sm font-extrabold text-flow-ink">Your question</label>
-            <div class="mt-2 flex flex-col gap-3 sm:flex-row">
-              <input id="question-input" name="question" required maxlength="240" autocomplete="off" class="min-h-12 min-w-0 flex-1 rounded-2xl border-2 border-flow-ink/25 bg-flow-cream px-4 py-3 text-flow-ink placeholder:text-stone-500 focus:border-flow-ink focus:outline-none" placeholder="For example: What should I do if my period starts at school?" />
-              <button id="question-submit" type="submit" class="inline-flex min-h-12 items-center justify-center rounded-full bg-flow-ink px-6 py-3 font-bold text-white transition hover:bg-rose-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-flow-ink">Ask privately <span class="ml-2" aria-hidden="true">→</span></button>
-            </div>
-            <p class="mt-2 text-xs leading-5 text-rose-950/70">The first use downloads an open-source model to your browser. No personal details are requested or stored.</p>
-          </form>
-          <div id="question-status" class="mt-5 hidden rounded-2xl bg-flow-cream px-4 py-3 text-sm font-semibold leading-6 text-flow-ink" role="status" aria-live="polite"></div>
-          <div id="question-answer" class="mt-5 hidden rounded-2xl border border-rose-100 bg-flow-cream p-5" aria-live="polite">
-            <p class="text-sm font-extrabold uppercase tracking-[0.12em] text-rose-700">FirstFlow answer</p>
-            <p id="question-answer-text" class="mt-2 leading-7 text-stone-700"></p>
-            <p class="mt-4 text-xs leading-5 text-stone-600">Educational support only, not a diagnosis. If symptoms are severe or worrying, talk with a trusted adult or health professional.</p>
-          </div>
+          <a href="./questions.html" class="inline-flex min-h-11 shrink-0 items-center justify-center rounded-full border-2 border-flow-ink/70 px-5 py-2.5 font-bold text-flow-ink transition hover:bg-white/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-flow-ink">Explore questions <span class="ml-2" aria-hidden="true">→</span></a>
         </div>
       </section>
     </main>
