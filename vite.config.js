@@ -1,18 +1,24 @@
 import { defineConfig } from 'vite'
 import tailwindcss from '@tailwindcss/vite'
 import { resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const root = fileURLToPath(new URL('.', import.meta.url))
 
 export default defineConfig({
+  base: '/firstflow/',
+
   plugins: [tailwindcss()],
+
   build: {
-    rolldownOptions: {
+    rollupOptions: {
       input: {
-        home: resolve(import.meta.dirname, 'index.html'),
-        getStarted: resolve(import.meta.dirname, 'get-started.html'),
-        howItWorks: resolve(import.meta.dirname, 'how-it-works.html'),
-        questions: resolve(import.meta.dirname, 'questions.html'),
-        quiz: resolve(import.meta.dirname, 'quiz.html'),
-        painSupport: resolve(import.meta.dirname, 'pain-support.html'),
+        home: resolve(root, 'index.html'),
+        getStarted: resolve(root, 'get-started.html'),
+        howItWorks: resolve(root, 'how-it-works.html'),
+        questions: resolve(root, 'questions.html'),
+        quiz: resolve(root, 'quiz.html'),
+        painSupport: resolve(root, 'pain-support.html'),
       },
     },
   },
