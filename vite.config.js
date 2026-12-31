@@ -3,9 +3,12 @@ import tailwindcss from '@tailwindcss/vite'
 import { resolve } from 'node:path'
 
 export default defineConfig({
+  base: '/firstflow/',
+
   plugins: [tailwindcss()],
+
   build: {
-    rolldownOptions: {
+    rollupOptions: {
       input: {
         home: resolve(import.meta.dirname, 'index.html'),
         getStarted: resolve(import.meta.dirname, 'get-started.html'),
