@@ -22,6 +22,135 @@ if (menuToggle && siteMenu) {
   })
 }
 
+const questionForm = document.querySelector('#question-form')
+
+if (questionForm) {
+  const questionInput = document.querySelector('#question-input')
+  const questionSubmit = document.querySelector('#question-submit')
+  const questionStatus = document.querySelector('#question-status')
+  const questionAnswer = document.querySelector('#question-answer')
+  const questionAnswerText = document.querySelector('#question-answer-text')
+  const knowledge = [
+    {
+      question: 'What should I do if my period starts at school?',
+      answer: 'Go somewhere private and ask a trusted adult, teacher, school nurse, or staff member for a pad or another period product and a place to change. It is okay to ask for help.',
+    },
+    {
+      question: 'Are periods normal?',
+      answer: 'Yes. A period is a normal body process. People can have different experiences, and early cycles may be irregular.',
+    },
+    {
+      question: 'What products can I use during a period?',
+      answer: 'Common options include pads, tampons, menstrual cups, and period underwear. A pad is often an easy first choice because it is worn outside the body. Follow the package directions and choose what feels comfortable.',
+    },
+    {
+      question: 'How do I use a pad?',
+      answer: 'Wash and dry your hands, remove the backing, and stick the pad securely inside clean underwear. Change it regularly and wrap used pads before placing them in a bin, not the toilet.',
+    },
+    {
+      question: 'How do I use a tampon safely?',
+      answer: 'Wash and dry your hands, follow the package directions, and use the lowest absorbency that works for your flow. Change it at least every 4–8 hours and never leave it in longer than the package says.',
+    },
+    {
+      question: 'How does a menstrual cup work?',
+      answer: 'A menstrual cup is inserted into the vagina to collect blood. Wash your hands and follow the manufacturer’s cleaning and use instructions. Stop and ask for help if insertion is painful or you cannot remove it.',
+    },
+    {
+      question: 'Is period blood dirty?',
+      answer: 'No. Period blood is part of a normal body process. Having a period does not mean someone is dirty or should feel ashamed.',
+    },
+    {
+      question: 'Does everyone have the same period schedule?',
+      answer: 'No. Periods can differ between people, and early cycles may not arrive on a regular schedule right away.',
+    },
+    {
+      question: 'Is period pain normal?',
+      answer: 'Mild cramps are common, but severe pain or pain that stops usual activities should not be brushed off. Tell a trusted adult and ask a health professional for advice.',
+    },
+    {
+      question: 'What can help with period cramps?',
+      answer: 'Warmth, a warm bath or shower, gentle movement, rest, and comfort measures may help some people. Ask a trusted adult before taking medicine and follow package directions or professional advice.',
+    },
+    {
+      question: 'Can I shower or do normal activities during my period?',
+      answer: 'Yes. A period does not usually require stopping normal activities. Choose what feels comfortable and ask a trusted adult or health professional if you are unsure.',
+    },
+    {
+      question: 'What should I carry in a period pouch?',
+      answer: 'Consider carrying one or two preferred products, spare underwear, a small disposable bag or pouch, and hand wipes or a way to wash hands.',
+    },
+  ]
+  let extractor
+  let knowledgeEmbeddings
+
+  const showStatus = (message) => {
+    questionStatus.textContent = message
+    questionStatus.classList.remove('hidden')
+  }
+
+  const hideStatus = () => {
+    questionStatus.classList.add('hidden')
+  }
+
+  const embed = async (texts) => {
+    const output = await extractor(texts, { pooling: 'mean', normalize: true })
+    return output.tolist()
+  }
+
+  const cosineSimilarity = (left, right) => {
+    let total = 0
+    for (let index = 0; index < left.length; index += 1) {
+      total += left[index] * right[index]
+    }
+    return total
+  }
+
+  questionForm.addEventListener('submit', async (event) => {
+    event.preventDefault()
+    const question = questionInput.value.trim()
+    if (!question) return
+
+    questionSubmit.disabled = true
+    questionAnswer.classList.add('hidden')
+    showStatus('Loading the private on-device model for the first time. This may take a moment.')
+
+    try {
+      if (!extractor) {
+        const { pipeline } = await import('@huggingface/transformers')
+        extractor = await pipeline('feature-extraction', 'Xenova/all-MiniLM-L6-v2', { dtype: 'q8' })
+        knowledgeEmbeddings = await embed(knowledge.map((entry) => entry.question))
+      }
+
+      showStatus('Finding the closest trusted guide locally...')
+      const [questionEmbedding] = await embed([question])
+      let bestIndex = 0
+      let bestSimilarity = -1
+
+      knowledgeEmbeddings.forEach((embedding, index) => {
+        const similarity = cosineSimilarity(questionEmbedding, embedding)
+        if (similarity > bestSimilarity) {
+          bestSimilarity = similarity
+          bestIndex = index
+        }
+      })
+
+      if (bestSimilarity < 0.35) {
+        questionAnswerText.textContent = 'I could not find a close match in FirstFlow’s local guides. Try asking about products, periods starting at school, cramps, or how a period works. For personal concerns, talk with a trusted adult or health professional.'
+      } else {
+        questionAnswerText.textContent = knowledge[bestIndex].answer
+      }
+
+      hideStatus()
+      questionAnswer.classList.remove('hidden')
+    } catch (error) {
+      console.error('Unable to load the local question helper:', error)
+      showStatus('The private helper could not load. Please check your connection for the one-time model download, then try again.')
+    } finally {
+      questionSubmit.disabled = false
+    }
+  })
+}
+
 const quizStage = document.querySelector('#quiz-stage')
 
 if (quizStage) {

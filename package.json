@@ -17,5 +17,8 @@
     "globals": "^16.0.0",
     "tailwindcss": "^4.3.5",
     "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.4.0"
   }
 }
