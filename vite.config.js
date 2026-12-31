@@ -13,6 +13,7 @@ export default defineConfig({
         questions: resolve(import.meta.dirname, 'questions.html'),
         quiz: resolve(import.meta.dirname, 'quiz.html'),
         painSupport: resolve(import.meta.dirname, 'pain-support.html'),
+        productGuide: resolve(import.meta.dirname, 'product-guide.html'),
       },
     },
   },
