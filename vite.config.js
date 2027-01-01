@@ -19,6 +19,7 @@ export default defineConfig({
         productGuide: resolve(import.meta.dirname, 'product-guide.html'),
         simulator: resolve(import.meta.dirname, 'simulator.html'),
         knowledgeCheck: resolve(import.meta.dirname, 'knowledge-check.html'),
+        readyPlan: resolve(import.meta.dirname, 'ready-plan.html'),
       },
     },
   },
