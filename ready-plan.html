@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#d67c80" />
+    <meta name="description" content="Make a simple, private plan to feel more prepared for your first period." />
+    <link rel="stylesheet" href="./style.css" />
+    <title>My First Period Ready Plan — FirstFlow</title>
+  </head>
+  <body>
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-white focus:px-5 focus:py-3">Skip to content</a>
+    <header class="px-4 pt-4 sm:px-6 sm:pt-6 lg:px-8">
+      <nav aria-label="Main navigation" class="relative mx-auto flex max-w-6xl items-center justify-between rounded-2xl bg-flow-cream px-4 py-3 shadow-sm sm:px-6">
+        <a href="./index.html" class="flex items-center gap-3" aria-label="FirstFlow home">
+          <span class="grid size-10 place-items-center rounded-full bg-flow-rose text-xl" aria-hidden="true">✿</span>
+          <span class="text-xl font-extrabold tracking-tight sm:text-2xl">First<span class="text-rose-700">Flow</span></span>
+        </a>
+        <button id="menu-toggle" class="grid size-11 place-items-center rounded-xl border border-rose-200 sm:hidden" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open navigation menu"><span aria-hidden="true" class="text-xl">☰</span></button>
+        <div id="site-menu" class="absolute left-4 right-4 top-[4.5rem] z-20 hidden flex-col gap-1 rounded-2xl border border-rose-100 bg-flow-cream p-3 shadow-lg sm:static sm:flex sm:flex-row sm:items-center sm:gap-1 sm:border-0 sm:bg-transparent sm:p-0 sm:shadow-none">
+          <a class="nav-link" href="./index.html">Home</a><a class="nav-link" href="./get-started.html">Start here</a><a class="nav-link" href="./how-it-works.html">Learn</a><a class="nav-link" href="./questions.html">Questions</a><a class="nav-link" href="./product-guide.html">Product guide</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" class="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+      <a href="./index.html" class="inline-flex min-h-11 items-center font-bold text-rose-950 hover:underline">← Back home</a>
+      <div class="mt-5 max-w-3xl">
+        <p class="text-sm font-extrabold uppercase tracking-[0.16em] text-rose-950/75">A little preparation can help</p>
+        <h1 class="mt-2 text-4xl font-extrabold tracking-tight text-flow-ink sm:text-5xl">My First Period Ready Plan</h1>
+        <p class="mt-4 text-lg leading-8 text-rose-950/85">You don't need to predict when your first period will happen. Use this simple checklist to think through what might help you feel prepared.</p>
+      </div>
+
+      <section class="mt-8 rounded-3xl border border-white/70 bg-flow-cream p-5 shadow-sm sm:p-7" aria-labelledby="progress-title">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div><p class="text-sm font-extrabold uppercase tracking-[0.12em] text-rose-700">Your preparation</p><h2 id="progress-title" class="mt-1 text-xl font-extrabold text-flow-ink">Your plan progress</h2></div>
+          <p id="ready-progress-label" class="text-sm font-bold text-rose-950" aria-live="polite">0 of 8 steps checked</p>
+        </div>
+        <div class="mt-4 h-3 overflow-hidden rounded-full bg-rose-100" role="progressbar" aria-label="Ready plan progress" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" id="ready-progress-track"><div id="ready-progress-bar" class="h-full w-0 rounded-full bg-flow-rose transition-all duration-300"></div></div>
+        <p id="ready-progress-message" class="mt-3 text-sm leading-6 text-stone-600" aria-live="polite">Check the steps that feel useful. You can come back to anything later.</p>
+      </section>
+
+      <div class="mt-6 grid gap-5">
+        <section class="rounded-3xl border border-rose-100 bg-flow-cream p-5 sm:p-7" aria-labelledby="pack-title">
+          <p class="text-sm font-extrabold uppercase tracking-[0.12em] text-rose-700">01 · What could I pack?</p>
+          <h2 id="pack-title" class="mt-1 text-2xl font-extrabold text-flow-ink">A small just-in-case pouch</h2>
+          <p class="mt-2 leading-7 text-stone-600">If you have these items available, keeping a few together can make it easier to manage a period away from home.</p>
+          <div class="mt-5 grid gap-3 sm:grid-cols-2">
+            <label class="flex items-start gap-3 rounded-2xl bg-white p-4"><input class="ready-check mt-1 size-5 accent-rose-700" type="checkbox"><span><strong class="block text-flow-ink">A menstrual product</strong><span class="mt-1 block text-sm leading-6 text-stone-600">For example, a pad that you know how to use.</span></span></label>
+            <label class="flex items-start gap-3 rounded-2xl bg-white p-4"><input class="ready-check mt-1 size-5 accent-rose-700" type="checkbox"><span><strong class="block text-flow-ink">Spare underwear</strong><span class="mt-1 block text-sm leading-6 text-stone-600">A spare pair, if you can pack one.</span></span></label>
+            <label class="flex items-start gap-3 rounded-2xl bg-white p-4"><input class="ready-check mt-1 size-5 accent-rose-700" type="checkbox"><span><strong class="block text-flow-ink">A small pouch</strong><span class="mt-1 block text-sm leading-6 text-stone-600">To keep your supplies together discreetly.</span></span></label>
+            <label class="flex items-start gap-3 rounded-2xl bg-white p-4"><input class="ready-check mt-1 size-5 accent-rose-700" type="checkbox"><span><strong class="block text-flow-ink">Tissues or wipes</strong><span class="mt-1 block text-sm leading-6 text-stone-600">For personal clean-up when needed.</span></span></label>
+          </div>
+          <a href="./product-guide.html" class="mt-5 inline-flex min-h-10 items-center font-bold text-rose-900 underline underline-offset-4">Explore the product guide →</a>
+        </section>
+
+        <section class="rounded-3xl border border-rose-100 bg-flow-cream p-5 sm:p-7" aria-labelledby="support-title">
+          <p class="text-sm font-extrabold uppercase tracking-[0.12em] text-rose-700">02 · Who can help me?</p>
+          <h2 id="support-title" class="mt-1 text-2xl font-extrabold text-flow-ink">Think of someone you trust</h2>
+          <p class="mt-2 leading-7 text-stone-600">It can help to know who you could talk to if you have questions or need supplies. You don't have to write their name here.</p>
+          <div class="mt-5 grid gap-3 sm:grid-cols-2">
+            <label class="flex items-center gap-3 rounded-2xl bg-white p-4"><input class="ready-check size-5 accent-rose-700" type="checkbox"><span class="font-semibold text-flow-ink">A parent or family member</span></label>
+            <label class="flex items-center gap-3 rounded-2xl bg-white p-4"><input class="ready-check size-5 accent-rose-700" type="checkbox"><span class="font-semibold text-flow-ink">A trusted teacher or school staff member</span></label>
+          </div>
+        </section>
+
+        <section class="rounded-3xl border border-rose-100 bg-flow-cream p-5 sm:p-7" aria-labelledby="know-title">
+          <p class="text-sm font-extrabold uppercase tracking-[0.12em] text-rose-700">03 · What do I know?</p>
+          <h2 id="know-title" class="mt-1 text-2xl font-extrabold text-flow-ink">A few helpful reminders</h2>
+          <div class="mt-5 space-y-3">
+            <label class="flex items-start gap-3 rounded-2xl bg-white p-4"><input class="ready-check mt-1 size-5 accent-rose-700" type="checkbox"><span class="leading-6 text-stone-700">I know that periods are a normal body process, and the first one can be surprising.</span></label>
+            <label class="flex items-start gap-3 rounded-2xl bg-white p-4"><input class="ready-check mt-1 size-5 accent-rose-700" type="checkbox"><span class="leading-6 text-stone-700">I know I can ask a trusted person for help if my period starts at school or away from home.</span></label>
+          </div>
+          <a href="./how-it-works.html" class="mt-5 inline-flex min-h-10 items-center font-bold text-rose-900 underline underline-offset-4">Learn how periods work →</a>
+        </section>
+      </div>
+
+      <section class="mt-6 rounded-3xl bg-flow-ink p-6 text-white sm:p-8" aria-labelledby="unexpected-title">
+        <p class="text-sm font-extrabold uppercase tracking-[0.12em] text-rose-200">If it happens unexpectedly</p>
+        <h2 id="unexpected-title" class="mt-2 text-2xl font-extrabold sm:text-3xl">You can take it one step at a time.</h2>
+        <p class="mt-3 leading-7 text-white/85">Find a private place if you can, ask someone you trust for a menstrual product or support, and remember that you have done nothing wrong. You do not need to handle everything alone.</p>
+        <a href="./simulator.html" class="mt-5 inline-flex min-h-11 items-center rounded-full bg-flow-cream px-5 py-2.5 font-bold text-flow-ink hover:bg-rose-100">Practise a real-life situation →</a>
+      </section>
+
+      <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
+        <button id="print-ready-plan" type="button" class="inline-flex min-h-12 items-center justify-center rounded-full bg-flow-ink px-6 py-3 font-bold text-white hover:bg-rose-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-flow-ink">Print my ready plan</button>
+        <button id="reset-ready-plan" type="button" class="inline-flex min-h-12 items-center justify-center rounded-full border-2 border-flow-ink/50 px-6 py-3 font-bold text-flow-ink hover:bg-white/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-flow-ink">Clear checks</button>
+      </div>
+      <p class="mt-4 text-sm leading-6 text-rose-950/75">Your checklist stays on this page while you use it. FirstFlow does not create an account or send your selections anywhere. If you leave or refresh the page, your checks will reset.</p>
+    </main>
+
+    <footer class="px-4 pb-6 sm:px-6 lg:px-8">
+      <div class="mx-auto flex max-w-6xl flex-col gap-2 border-t border-white/50 py-5 text-sm text-rose-950/75 sm:flex-row sm:items-center sm:justify-between">
+        <p><span class="font-extrabold text-flow-ink">FirstFlow</span> · Periods are normal. Everyone can learn.</p>
+        <p>Learning support, not a diagnosis.</p>
+      </div>
+    </footer>
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
