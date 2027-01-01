@@ -1,80 +1,337 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#d67c80" />
-    <meta name="description" content="Kind, clear answers to common questions and myths about periods." />
-    <link rel="stylesheet" href="./style.css" />
-    <title>Questions &amp; Myths � FirstFlow</title>
-  </head>
-  <body>
-    <header class="px-4 pt-4 sm:px-6 sm:pt-6 lg:px-8">
-      <nav aria-label="Main navigation" class="relative mx-auto flex max-w-6xl items-center justify-between rounded-2xl bg-flow-cream px-4 py-3 shadow-sm sm:px-6">
-        <a href="./index.html" class="flex items-center gap-3" aria-label="FirstFlow home"><span class="grid size-10 place-items-center rounded-full bg-flow-rose text-xl" aria-hidden="true">?</span><span class="text-xl font-extrabold tracking-tight sm:text-2xl">First<span class="text-rose-700">Flow</span></span></a>
-        <button id="menu-toggle" class="grid size-11 place-items-center rounded-xl border border-rose-200 sm:hidden" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open navigation menu"><span aria-hidden="true" class="text-xl">?</span></button>
-        <div id="site-menu" class="absolute left-4 right-4 top-[4.5rem] z-20 hidden flex-col gap-1 rounded-2xl border border-rose-100 bg-flow-cream p-3 shadow-lg sm:static sm:flex sm:flex-row sm:items-center sm:gap-1 sm:border-0 sm:bg-transparent sm:p-0 sm:shadow-none">
-          <a class="nav-link" href="./index.html">Home</a><a class="nav-link" href="./get-started.html">Get started</a><a class="nav-link" href="./how-it-works.html">How periods work</a><a class="nav-link" href="./pain-support.html">Pain support</a><a class="nav-link" href="./product-guide.html">Product guide</a>
-        </div>
-      </nav>
-    </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#d67c80" />
+  <meta name="description" content="Discover answers to common questions about periods, menstrual health, and first-period preparation." />
+  <link rel="stylesheet" href="./style.css" />
+  <title>Questions & Myths | FirstFlow</title>
+</head>
 
-    <main id="main" class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
-      <a href="./index.html" class="inline-flex min-h-11 items-center font-bold text-rose-950 hover:underline">? Back home</a>
-      <div class="mt-5 max-w-3xl">
-        <p class="text-sm font-extrabold uppercase tracking-[0.16em] text-rose-700">Curious? Ask away.</p>
-        <h1 class="mt-2 text-4xl font-extrabold tracking-tight text-flow-ink sm:text-5xl">Questions &amp; myths</h1>
-        <p class="mt-4 text-lg leading-8 text-rose-950/85">There are no silly questions about periods. Open a question to see a short answer.</p>
+<body>
+  <!-- Navigation -->
+  <header class="px-4 pt-4 sm:px-6 sm:pt-6 lg:px-8">
+    <nav aria-label="Main navigation"
+      class="relative mx-auto flex max-w-6xl items-center justify-between rounded-2xl bg-flow-cream px-4 py-3 shadow-sm sm:px-6">
+
+      <a href="./index.html" class="flex items-center gap-3" aria-label="FirstFlow home">
+        <span class="grid size-10 place-items-center rounded-full bg-flow-rose text-xl" aria-hidden="true">?</span>
+        <span class="text-xl font-extrabold tracking-tight sm:text-2xl">
+          First<span class="text-rose-700">Flow</span>
+        </span>
+      </a>
+
+      <button id="menu-toggle"
+        class="grid size-11 place-items-center rounded-xl border border-rose-200 sm:hidden"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-menu"
+        aria-label="Open navigation menu">
+        <span aria-hidden="true" class="text-xl">☰</span>
+      </button>
+
+      <div id="site-menu"
+        class="absolute left-4 right-4 top-[4.5rem] z-20 hidden flex-col gap-1 rounded-2xl border border-rose-100 bg-flow-cream p-3 shadow-lg sm:static sm:flex sm:flex-row sm:items-center sm:gap-1 sm:border-0 sm:bg-transparent sm:p-0 sm:shadow-none"><a class="nav-link" href="./index.html">Home</a><a class="nav-link" href="./get-started.html">Start here</a><a class="nav-link" href="./knowledge-check.html">Quiz</a><a class="nav-link" href="./questions.html">Questions</a><a class="nav-link" href="./product-guide.html">Product guide</a></div>
+    </nav>
+  </header>
+
+  <main id="main" class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+
+    <a href="./index.html"
+      class="inline-flex min-h-11 items-center font-bold text-rose-950 hover:underline">
+      ← Back home
+    </a>
+
+    <!-- Introduction -->
+    <section class="mt-5 max-w-3xl">
+      
+
+      <h1 class="mt-2 text-4xl font-extrabold tracking-tight text-flow-ink sm:text-5xl">
+        Questions & Myths
+      </h1>
+
+      <p class="mt-4 text-lg leading-8 text-rose-950/85">
+        There are no silly questions about periods.
+        Whether you're preparing for your first period or
+        already experiencing them, you deserve clear,
+        reliable answers.
+      </p>
+    </section>
+
+    <!-- What's Normal -->
+    <section class="mt-12" aria-labelledby="normal-heading">
+
+      
+
+      <h2 id="normal-heading"
+        class="mt-2 text-3xl font-extrabold text-flow-ink">
+        What's Normal?
+      </h2>
+
+      <p class="mt-3 max-w-3xl text-lg leading-8 text-rose-950/85">
+        Your body is unique. Periods don't look exactly the
+        same for everyone. Explore some common questions
+        about menstrual health.
+      </p>
+
+      <div class="mt-5 grid gap-3">
+
+        <details class="faq-item">
+          <summary>At what age should my first period start?</summary>
+          <p>
+            Many girls have their first period around age 12,
+            although it can start earlier or later.
+            Everyone develops at a different pace.
+            If you haven't started your period by age 15,
+            speak with a healthcare professional.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How many days should my period last?</summary>
+          <p>
+            A period usually lasts between 2 and 7 days.
+            Your first few periods may be irregular or
+            different in length. If bleeding regularly lasts
+            longer than 7 days, ask a healthcare professional
+            for advice.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How often should I get my period?</summary>
+          <p>
+            A menstrual cycle is counted from the first day
+            of one period to the first day of the next.
+            During adolescence, cycles can vary and may
+            be irregular, especially during the first few years.
+            A 28-day cycle is not a rule everyone must follow.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Is irregular menstruation normal?</summary>
+          <p>
+            It is common for periods to be irregular when
+            menstruation first begins. Your body may take
+            time to settle into a pattern.
+            However, if you are worried about your cycle,
+            speak with a healthcare professional.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>What colours can period blood be?</summary>
+          <p>
+            Period blood can be bright red, dark red,
+            pinkish or brown. Brown blood is often older
+            blood that has taken longer to leave the body.
+            Colour can change during your period.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Is it normal to experience period cramps?</summary>
+          <p>
+            Mild cramps are common. They happen because
+            the uterus contracts during menstruation.
+            However, severe pain or pain that stops you
+            from attending school or doing everyday
+            activities should not be ignored.
+          </p>
+          <a class="mt-3 inline-flex min-h-10 items-center font-bold text-rose-800 underline underline-offset-4"
+            href="./pain-support.html">
+            Read the pain support guide →
+          </a>
+        </details>
+
+        <details class="faq-item">
+          <summary>How often should I change my pad?</summary>
+          <p>
+            Change your pad regularly, following the product
+            instructions and changing it sooner if it becomes
+            full or uncomfortable. Wash your hands before
+            and after changing it.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can I shower during my period?</summary>
+          <p>
+            Yes! You can shower and bathe during your period.
+            Keeping your body clean can help you feel
+            comfortable. You don't need to avoid bathing
+            because you're menstruating.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can my first period start at school?</summary>
+          <p>
+            Yes. If your period starts at school, try to stay
+            calm. Ask a teacher, school nurse or trusted adult
+            for help getting a menstrual product and somewhere
+            private to change.
+          </p>
+        </details>
+
       </div>
+    </section>
 
-      <section aria-labelledby="faq-heading" class="mt-9">
-        <h2 id="faq-heading" class="text-2xl font-extrabold text-flow-ink sm:text-3xl">Common questions</h2>
-        <div class="mt-4 grid gap-3">
-          <details class="faq-item">
-            <summary>Are periods normal?</summary>
-            <p>Yes. A period is a normal body process. People can have different experiences, and it�s okay to ask questions or talk about it.</p>
-          </details>
-          <details class="faq-item">
-            <summary>Can my first period start at school?</summary>
-            <p>It can. If you�re at school and need a period product or a place to get changed, ask a teacher, school nurse, or another adult you trust.</p>
-          </details>
-          <details class="faq-item">
-            <summary>Does everyone�s period happen on the same schedule?</summary>
-            <p>No. Periods can be different from person to person. When periods first begin, they may not arrive on a regular schedule right away.</p>
-          </details>
-          <details class="faq-item">
-            <summary>Is period blood dirty?</summary>
-            <p>No. Period blood is part of a normal body process. Having a period does not mean someone is dirty or needs to hide.</p>
-          </details>
-          <details class="faq-item">
-            <summary>Is period pain always normal?</summary>
-            <p>Mild cramps are common, but severe pain or pain that stops you from doing everyday activities should not be brushed off. Tell a trusted adult and ask a health professional for advice.</p>
-            <a class="mt-3 inline-flex min-h-10 items-center font-bold text-rose-800 underline decoration-rose-300 underline-offset-4 hover:text-rose-950" href="./pain-support.html">Read the pain support guide <span class="ml-2" aria-hidden="true">?</span></a>
-          </details>
-          <details class="faq-item">
-            <summary>Can I shower or do normal activities during my period?</summary>
-            <p>In general, having a period doesn�t mean you have to stop your usual activities. Choose what feels comfortable for your body, and ask a trusted adult or health professional if you�re unsure.</p>
-          </details>
-        </div>
-      </section>
+    <!-- When to Get Help -->
+    <section class="mt-12 rounded-3xl border border-rose-100 bg-flow-cream p-6 sm:p-8"
+      aria-labelledby="help-heading">
 
-      <section class="mt-10 rounded-3xl bg-flow-ink p-6 text-white sm:p-8" aria-labelledby="myth-heading">
-        <p class="text-sm font-extrabold uppercase tracking-[0.16em] text-rose-200">Myth check</p>
-        <h2 id="myth-heading" class="mt-2 text-2xl font-extrabold sm:text-3xl">�Periods should be kept secret.�</h2>
-        <p class="mt-3 max-w-3xl leading-7 text-white/85"><strong class="text-white">Myth.</strong> Periods are a normal part of life. Everyone can learn about them, speak respectfully, and help someone get support or supplies.</p>
-      </section>
+      
 
-      <aside class="mt-8 rounded-2xl border border-rose-100 bg-flow-cream p-5 sm:p-6">
-        <h2 class="font-extrabold text-flow-ink">Want to read more?</h2>
-        <p class="mt-2 leading-7 text-stone-600">These guides are educational and don�t replace advice from a health professional.</p>
-        <div class="mt-3 flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:gap-5">
-          <a class="font-bold text-rose-800 underline decoration-rose-300 underline-offset-4" href="https://www.nhs.uk/conditions/periods/starting-periods/" target="_blank" rel="noreferrer">NHS: Starting your periods ?</a>
-          <a class="font-bold text-rose-800 underline decoration-rose-300 underline-offset-4" href="https://www.unicef.org/pacificislands/media/6291/file" target="_blank" rel="noreferrer">UNICEF: Talking about menstruation ?</a>
-        </div>
-      </aside>
-    </main>
+      <h2 id="help-heading"
+        class="mt-2 text-2xl font-extrabold text-flow-ink sm:text-3xl">
+        When should I get help?
+      </h2>
 
-    <footer class="px-4 pb-6 sm:px-6 lg:px-8"><div class="mx-auto flex max-w-6xl flex-col gap-2 border-t border-white/50 py-5 text-sm text-rose-950/75 sm:flex-row sm:items-center sm:justify-between"><p><span class="font-extrabold text-flow-ink">FirstFlow</span> � Periods are normal. Everyone can learn.</p><p>Learning support, not a diagnosis.</p></div></footer>
-    <script type="module" src="/script.js"></script>
-  </body>
+      <p class="mt-3 leading-7 text-rose-950/85">
+        Some menstrual changes deserve attention.
+        Speak with a trusted adult and healthcare
+        professional if you experience:
+      </p>
+
+      <ul class="mt-4 list-disc space-y-3 pl-6 leading-7 text-rose-950/85">
+        <li>Very heavy bleeding or bleeding that regularly lasts longer than 7 days.</li>
+        <li>Severe period pain that affects everyday activities.</li>
+        <li>Dizziness or fainting, particularly alongside bleeding.</li>
+        <li>Periods that suddenly change significantly or stop unexpectedly.</li>
+        <li>Worries about your menstrual health that you cannot resolve.</li>
+      </ul>
+
+      <p class="mt-4 text-sm leading-6 text-stone-600">
+        If you feel faint, seriously unwell or have very heavy
+        bleeding, seek urgent medical help.
+      </p>
+    </section>
+
+    <!-- Common Questions -->
+    <section aria-labelledby="faq-heading" class="mt-12">
+
+      
+
+      <h2 id="faq-heading"
+        class="mt-2 text-2xl font-extrabold text-flow-ink sm:text-3xl">
+        Common Questions
+      </h2>
+
+      <div class="mt-4 grid gap-3">
+
+        <details class="faq-item">
+          <summary>Are periods normal?</summary>
+          <p>
+            Yes. Menstruation is a normal biological process.
+            It is nothing to be ashamed of or hide.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Is period blood dirty?</summary>
+          <p>
+            No. Period blood is a mixture of blood and
+            tissue from the lining of the uterus.
+            Having a period does not make someone dirty.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can I exercise during my period?</summary>
+          <p>
+            Yes. You can continue activities you feel
+            comfortable doing. Gentle movement may also
+            help some people feel better.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Should I be embarrassed to ask questions?</summary>
+          <p>
+            Not at all. Learning about your body is important.
+            You deserve accurate information and should
+            feel comfortable asking a trusted adult or
+            healthcare professional for help.
+          </p>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- Myth Check -->
+    <section class="mt-12 rounded-3xl bg-flow-ink p-6 text-white sm:p-8"
+      aria-labelledby="myth-heading">
+
+      
+
+      <h2 id="myth-heading" class="mt-2 text-2xl font-extrabold sm:text-3xl">
+        "Periods should be kept secret."
+      </h2>
+
+      <p class="mt-3 max-w-3xl leading-7 text-white/85">
+        <strong class="text-white">Myth.</strong>
+        Periods are a normal part of life. Everyone deserves
+        to learn about menstruation, discuss it respectfully
+        and have access to the support and supplies they need.
+      </p>
+    </section>
+
+    <!-- Trusted Resources -->
+    <aside class="mt-10 rounded-2xl border border-rose-100 bg-flow-cream p-5 sm:p-6">
+
+      <h2 class="font-extrabold text-flow-ink">
+        Want to learn more?
+      </h2>
+
+      <p class="mt-2 leading-7 text-stone-600">
+        FirstFlow provides educational information.
+        These trusted organisations offer additional
+        menstrual health guidance.
+      </p>
+
+      <div class="mt-4 flex flex-col gap-3">
+
+        <a class="font-bold text-rose-800 underline decoration-rose-300 underline-offset-4"
+          href="https://www.nhs.uk/conditions/periods/starting-periods/"
+          target="_blank" rel="noopener noreferrer">
+          NHS: Starting your periods →
+        </a>
+
+        <a class="font-bold text-rose-800 underline decoration-rose-300 underline-offset-4"
+          href="https://www.nhs.uk/conditions/periods/"
+          target="_blank" rel="noopener noreferrer">
+          NHS: Periods →
+        </a>
+
+        <a class="font-bold text-rose-800 underline decoration-rose-300 underline-offset-4"
+          href="https://www.unicef.org/"
+          target="_blank" rel="noopener noreferrer">
+          UNICEF: Menstrual health resources →
+        </a>
+
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="px-4 pb-6 sm:px-6 lg:px-8">
+    <div class="mx-auto flex max-w-6xl flex-col gap-2 border-t border-white/50 py-5 text-sm text-rose-950/75 sm:flex-row sm:items-center sm:justify-between">
+
+      <p>
+        <span class="font-extrabold text-flow-ink">FirstFlow</span>
+        — For adolescent girls.
+      </p>
+
+      <p>Unwell or worried? Tell a trusted adult or health worker.</p>
+
+    </div>
+  </footer>
+
+  <script type="module" src="./script.js"></script>
+</body>
 </html>

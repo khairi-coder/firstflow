@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#d67c80" />
+    <meta name="description" content="Practise what you might do in common first-period situations with FirstFlow." />
+    <link rel="stylesheet" href="./style.css" />
+    <title>First Period Simulator — FirstFlow</title>
+  </head>
+  <body>
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-white focus:px-5 focus:py-3">Skip to content</a>
+    <header class="px-4 pt-4 sm:px-6 sm:pt-6 lg:px-8">
+      <nav aria-label="Main navigation" class="relative mx-auto flex max-w-6xl items-center justify-between rounded-2xl bg-flow-cream px-4 py-3 shadow-sm sm:px-6">
+        <a href="./index.html" class="flex items-center gap-3" aria-label="FirstFlow home">
+          <span class="grid size-10 place-items-center rounded-full bg-flow-rose text-xl" aria-hidden="true">✿</span>
+          <span class="text-xl font-extrabold tracking-tight sm:text-2xl">First<span class="text-rose-700">Flow</span></span>
+        </a>
+        <button id="menu-toggle" class="grid size-11 place-items-center rounded-xl border border-rose-200 text-flow-ink sm:hidden" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open navigation menu">
+          <span aria-hidden="true" class="text-xl">☰</span>
+        </button>
+        <div id="site-menu" class="absolute left-4 right-4 top-[4.5rem] z-20 hidden flex-col gap-1 rounded-2xl border border-rose-100 bg-flow-cream p-3 shadow-lg sm:static sm:flex sm:flex-row sm:items-center sm:gap-1 sm:border-0 sm:bg-transparent sm:p-0 sm:shadow-none"><a class="nav-link" href="./index.html">Home</a><a class="nav-link" href="./get-started.html">Start here</a><a class="nav-link" href="./knowledge-check.html">Quiz</a><a class="nav-link" href="./questions.html">Questions</a><a class="nav-link" href="./product-guide.html">Product guide</a></div>
+      </nav>
+    </header>
+
+    <main id="main" class="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+      <a href="./index.html" class="inline-flex min-h-11 items-center font-bold text-rose-950 hover:underline">← Back home</a>
+      <div class="mt-5 max-w-3xl">
+        
+        <h1 class="mt-2 text-4xl font-extrabold tracking-tight text-flow-ink sm:text-5xl">What would you do?</h1>
+        <p class="mt-4 text-lg leading-8 text-rose-950/85">Try four everyday situations someone might face when their period starts. Choose what you think you would do, then read a gentle explanation. There are no scores and your choices are not saved.</p>
+      </div>
+
+      <section class="mt-8 rounded-3xl border border-rose-100 bg-flow-cream p-5 shadow-lg sm:p-8" aria-labelledby="scenario-title">
+        <div class="flex items-center justify-between gap-4">
+          <p id="scenario-count" class="text-sm font-bold text-stone-600">Situation 1 of 4</p>
+          <p class="rounded-full bg-white px-4 py-2 text-xs font-bold text-rose-800">No grades. Just learning.</p>
+        </div>
+        <div class="mt-3 h-2 overflow-hidden rounded-full bg-rose-100" role="progressbar" aria-label="Simulator progress" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" id="progress-track">
+          <div id="progress-fill" class="h-full w-0 rounded-full bg-rose-600 transition-all duration-300"></div>
+        </div>
+        <div class="mt-7">
+          <p id="scenario-context" class="text-sm font-bold text-rose-700"></p>
+          <h2 id="scenario-title" tabindex="-1" class="mt-2 text-2xl font-extrabold leading-8 text-flow-ink sm:text-3xl"></h2>
+          <div id="scenario-choices" class="mt-6 grid gap-3"></div>
+          <div id="scenario-feedback" class="mt-5 hidden rounded-2xl bg-rose-50 p-5" aria-live="polite" tabindex="-1">
+            <h3 id="feedback-title" class="font-extrabold text-flow-ink"></h3>
+            <p id="feedback-text" class="mt-2 leading-7 text-stone-700"></p>
+          </div>
+          <button id="next-scenario" type="button" class="mt-5 hidden min-h-11 items-center justify-center rounded-full bg-flow-ink px-5 py-2.5 font-bold text-white hover:bg-rose-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-flow-ink">Next situation</button>
+        </div>
+      </section>
+
+      
+    </main>
+
+    <footer class="px-4 pb-6 sm:px-6 lg:px-8">
+      <div class="mx-auto flex max-w-6xl flex-col gap-2 border-t border-white/50 py-5 text-sm text-rose-950/75 sm:flex-row sm:items-center sm:justify-between">
+        <p><span class="font-extrabold text-flow-ink">FirstFlow</span> · For adolescent girls.</p>
+        <p>Unwell or worried? Tell a trusted adult or health worker.</p>
+      </div>
+    </footer>
+    <script type="module" src="./script.js"></script>
+    <script>
+      const scenarios = [
+        {context:'At school',title:'You see a blood stain on your uniform in the middle of class.',choices:[{label:'Tie a sweater or hijab around it, if you can, and ask to step out.',good:true,feedback:'Good. Cover it, get a pad from someone you trust, and rinse the stain in cold water when you can.'},{label:'Stay seated until everyone has gone home.',good:false,feedback:'The stain can grow and you may need a pad. You can ask to leave without explaining to the class.'}]},
+        {context:'No pad, no money',title:'Your period starts and you cannot buy pads right now.',choices:[{label:'Ask a school nurse, teacher, relative or health worker for help.',good:true,feedback:'Yes. While you wait, clean folded cotton cloth can help. Change it often, wash it with soap and dry it fully.'},{label:'Use tissue or any old rag for the whole day.',good:false,feedback:'Tissue falls apart and dirty cloth can irritate. Use clean cotton and ask for help.'}]},
+        {context:'At night',title:'You keep leaking onto your bed while you sleep.',choices:[{label:'Use a fresh pad at bedtime and put an old clean towel under you.',good:true,feedback:'Good. A longer night pad can help. If you soak pads every 1–2 hours, tell an adult and get medical help.'},{label:'Stop drinking water in the evening.',good:false,feedback:'Drinking less will not stop a period. Try a fresh or longer pad.'}]},
+        {context:'Asking for help',title:'You need a pad, but only a male teacher is nearby.',choices:[{label:'Say: “I need to see the nurse or a female teacher, please.”',good:true,feedback:'That is enough. You do not have to explain more than you want to.'},{label:'Say nothing and hope it stops.',good:false,feedback:'A period will not stop because you wait. A short sentence can get you help.'}]}
+      ];
+
+      const count = document.querySelector('#scenario-count');
+      const context = document.querySelector('#scenario-context');
+      const title = document.querySelector('#scenario-title');
+      const choices = document.querySelector('#scenario-choices');
+      const feedback = document.querySelector('#scenario-feedback');
+      const feedbackTitle = document.querySelector('#feedback-title');
+      const feedbackText = document.querySelector('#feedback-text');
+      const nextButton = document.querySelector('#next-scenario');
+      const progressTrack = document.querySelector('#progress-track');
+      const progressFill = document.querySelector('#progress-fill');
+      let current = 0;
+      let answered = false;
+
+      function updateProgress(completed) {
+        count.textContent = current < scenarios.length ? `Situation ${current + 1} of ${scenarios.length}` : 'All situations complete';
+        progressTrack.setAttribute('aria-valuenow', String(completed));
+        progressFill.style.width = `${(completed / scenarios.length) * 100}%`;
+      }
+
+      function renderScenario() {
+        const scenario = scenarios[current];
+        answered = false;
+        feedback.classList.add('hidden');
+        nextButton.classList.add('hidden');
+        nextButton.classList.remove('inline-flex');
+        context.textContent = scenario.context;
+        title.textContent = scenario.title;
+        choices.replaceChildren();
+        scenario.choices.forEach((choice) => {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.className = 'quiz-choice';
+          button.textContent = choice.label;
+          button.addEventListener('click', () => {
+            if (answered) return;
+            answered = true;
+            choices.querySelectorAll('button').forEach((item) => { item.disabled = true; });
+            feedbackTitle.textContent = choice.good ? 'That is a helpful response.' : 'Let’s think about that.';
+            feedbackText.textContent = choice.feedback;
+            feedback.classList.remove('hidden');
+            nextButton.textContent = current === scenarios.length - 1 ? 'Finish' : 'Next situation';
+            nextButton.classList.remove('hidden');
+            nextButton.classList.add('inline-flex');
+            updateProgress(current + 1);
+            feedback.focus();
+          });
+          choices.append(button);
+        });
+        updateProgress(current);
+      }
+
+      nextButton.addEventListener('click', () => {
+        if (!answered) return;
+
+        if (current >= scenarios.length) {
+          current = 0;
+          renderScenario();
+          title.focus();
+          return;
+        }
+
+        current += 1;
+        if (current < scenarios.length) {
+          renderScenario();
+          title.focus();
+        } else {
+          context.textContent = 'SIMULATOR COMPLETE';
+          title.textContent = 'You’ve completed all four situations.';
+          choices.replaceChildren();
+          feedback.classList.remove('hidden');
+          feedbackTitle.textContent = 'What to remember';
+          feedbackText.textContent = 'You deserve clear information, privacy, and support. You can ask questions, speak with someone you trust, and learn at your own pace. Your choices were not recorded.';
+          nextButton.textContent = 'Start again';
+          nextButton.classList.remove('hidden');
+          nextButton.classList.add('inline-flex');
+          updateProgress(scenarios.length);
+          title.focus();
+        }
+      });
+
+      renderScenario();
+    </script>
+  </body>
+</html>

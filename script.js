@@ -170,3 +170,39 @@ if (quizStage) {
 
   renderQuestion()
 }
+
+
+const readyPlan = document.querySelector('#ready-progress-track')
+
+if (readyPlan) {
+  const checks = [...document.querySelectorAll('.ready-check')]
+  const progressLabel = document.querySelector('#ready-progress-label')
+  const progressBar = document.querySelector('#ready-progress-bar')
+  const progressMessage = document.querySelector('#ready-progress-message')
+
+  function updateReadyProgress() {
+    const completed = checks.filter((check) => check.checked).length
+    const total = checks.length
+    progressLabel.textContent = `${completed} of ${total} steps checked`
+    readyPlan.setAttribute('aria-valuemax', String(total))
+    readyPlan.setAttribute('aria-valuenow', String(completed))
+    progressBar.style.width = `${(completed / total) * 100}%`
+
+    if (completed === total) {
+      progressMessage.textContent = 'You have reviewed every step. Being prepared does not mean you need to have everything figured out.'
+    } else if (completed === 0) {
+      progressMessage.textContent = 'Check the steps that feel useful. You can come back to anything later.'
+    } else {
+      progressMessage.textContent = 'Good progress. There is no deadline and you can change your checks whenever you like.'
+    }
+  }
+
+  checks.forEach((check) => check.addEventListener('change', updateReadyProgress))
+  document.querySelector('#print-ready-plan')?.addEventListener('click', () => window.print())
+  document.querySelector('#reset-ready-plan')?.addEventListener('click', () => {
+    checks.forEach((check) => { check.checked = false })
+    updateReadyProgress()
+  })
+
+  updateReadyProgress()
+}
