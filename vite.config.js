@@ -18,6 +18,7 @@ export default defineConfig({
         painSupport: resolve(import.meta.dirname, 'pain-support.html'),
         productGuide: resolve(import.meta.dirname, 'product-guide.html'),
         simulator: resolve(import.meta.dirname, 'simulator.html'),
+        knowledgeCheck: resolve(import.meta.dirname, 'knowledge-check.html'),
       },
     },
   },
