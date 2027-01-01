@@ -16,7 +16,7 @@ Research in Nigeria points to a real need for better menstrual health education:
 
 - A **2023 systematic review** of 13 studies on in-school adolescent girls in Nigeria reported poor menstrual knowledge among 82.6% of participants represented in the reviewed studies, negative attitudes among 70.3%, and inadequate preparation for the first menstrual period. These findings describe the studies reviewed; they should not be interpreted as a nationally representative estimate of every adolescent girl in Nigeria.
 - **UNICEF Nigeria's 2025 story, _From Shame to Strength_,** describes how silence, stigma, and fear can shape girls' first-period experiences, while showing the value of supportive menstrual-health education.
-- The **Federal Government of Nigeria and UNICEF's 2024 Situation Analysis** reported that only 8% of schools had separate girls' toilet compartments with provisions for menstrual hygiene management. This highlights that education is important, while also showing that information alone cannot solve infrastructure barriers.
+- The **Federal Government of Nigeria and UNICEF's 2024 Situation Analysis** documents wider challenges affecting children and adolescents, including education and essential services. It reinforces that menstrual health is influenced by more than information alone; access to suitable facilities and support also matters.
 - The **World Health Organization's 2026 menstrual health fact sheet** describes menstrual health as including timely access to accurate, age-appropriate information before the first menstrual cycle, as well as dignity, support, suitable facilities, and access to care.
 
 These sources establish the need that informed FirstFlow's design. They do **not** demonstrate that FirstFlow has already improved health outcomes. Its impact still needs to be evaluated with users.
@@ -38,7 +38,7 @@ FirstFlow aims to contribute to better menstrual-health literacy and first-perio
 
 1. Understand menstruation as a normal biological process.
 2. Know practical steps they can take when a period starts.
-3. question common myths and stigma.
+3. Question common myths and stigma.
 4. Identify situations in which they should seek help from a trusted adult or health professional.
 
 The intended impact is improved understanding and preparedness—not diagnosis or treatment. FirstFlow does not claim measured health outcomes yet.
@@ -84,7 +84,7 @@ npm run build
 
 1. Uzoechi, C. A., Parsa, A. D., Mahmud, I., Alasqah, I., & Kabir, R. (2023). **Menstruation among In-School Adolescent Girls and Its Literacy and Practices in Nigeria: A Systematic Review.** *Medicina, 59*(12), 2073. https://doi.org/10.3390/medicina59122073
 2. UNICEF Nigeria. (2025, June 12). **From Shame to Strength.** https://www.unicef.org/nigeria/stories/shame-strength
-3. Federal Government of Nigeria & UNICEF. (2024). **Situation Analysis of Children and Adolescents in Nigeria, 2024.** https://www.unicef.org/nigeria/media/14381/file/Nigeria%20SitAn%202024%20Report_pdf.pdf.pdf
+3. Federal Ministry of Budget and Economic Planning & UNICEF Nigeria. (2024). **The State of Nigeria's Children 2024: Summary of the Updated Situational Analysis of Children and Adolescents in Nigeria.** https://www.unicef.org/nigeria/reports/updated-situation-analysis-nigeria-2024
 4. World Health Organization. (2026, June 18). **Menstrual health.** https://www.who.int/news-room/fact-sheets/detail/menstrual-health
 
 ---
