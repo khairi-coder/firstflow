@@ -59,10 +59,14 @@ A future, voluntary and privacy-conscious evaluation could compare participants'
 
 ## Built with
 
-- HTML
-- Tailwind CSS
-- JavaScript
-- Vite
+- **HTML:** structures the learning pages, simulator, guides, and Ready Plan.
+- **Tailwind CSS:** styles the interface and makes layouts responsive across screen sizes.
+- **JavaScript:** powers interactive features such as simulator feedback, quizzes, and Ready Plan progress and reset controls.
+- **Vite:** runs the local development server and builds the multi-page site for deployment.
+- **OpenAI Codex:** assisted with implementing and debugging code in the development workflow.
+- **ChatGPT:** assisted with planning, feature ideas, research synthesis, and refining the project documentation.
+
+Codex and ChatGPT were development aids, not runtime dependencies. FirstFlow does not require an AI API to run.
 
 ## Run locally
 
