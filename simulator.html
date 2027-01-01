@@ -159,19 +159,30 @@
 
       nextButton.addEventListener('click', () => {
         if (!answered) return;
+
+        if (current >= scenarios.length) {
+          current = 0;
+          renderScenario();
+          title.focus();
+          return;
+        }
+
         current += 1;
         if (current < scenarios.length) {
           renderScenario();
           title.focus();
         } else {
-          context.textContent = 'You have completed the practice.';
-          title.textContent = 'You deserve clear information and support.';
+          context.textContent = 'SIMULATOR COMPLETE';
+          title.textContent = 'You’ve completed all four situations.';
           choices.replaceChildren();
           feedback.classList.remove('hidden');
-          feedbackTitle.textContent = 'Remember';
-          feedbackText.textContent = 'You can ask questions, seek help from someone you trust, and learn at your own pace. Your choices were not recorded.';
-          nextButton.classList.add('hidden');
+          feedbackTitle.textContent = 'What to remember';
+          feedbackText.textContent = 'You deserve clear information, privacy, and support. You can ask questions, speak with someone you trust, and learn at your own pace. Your choices were not recorded.';
+          nextButton.textContent = 'Start again';
+          nextButton.classList.remove('hidden');
+          nextButton.classList.add('inline-flex');
           updateProgress(scenarios.length);
+          title.focus();
         }
       });
 
