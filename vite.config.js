@@ -17,6 +17,7 @@ export default defineConfig({
         quiz: resolve(import.meta.dirname, 'quiz.html'),
         painSupport: resolve(import.meta.dirname, 'pain-support.html'),
         productGuide: resolve(import.meta.dirname, 'product-guide.html'),
+        simulator: resolve(import.meta.dirname, 'simulator.html'),
       },
     },
   },
