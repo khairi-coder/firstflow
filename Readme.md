@@ -28,6 +28,7 @@ FirstFlow turns the need for menstrual-health information into a simple learning
 - **Start here:** practical guidance for someone preparing for a first period or whose period has just started.
 - **Learn:** clear explanations about menstruation and what to expect.
 - **Questions & myths:** answers to common questions and respectful correction of misconceptions.
+- **My First Period Ready Plan:** an interactive eight-step checklist for preparing supplies, identifying trusted support, and reviewing practical reminders. Users can print or reset the plan; selections are not saved or sent to a server.
 - **First Period Simulator:** four everyday scenarios covering a period starting at school, needing a menstrual product, encountering a period myth, and experiencing cramps that interfere with daily activities. Users choose a response and receive supportive educational feedback. There are no grades, and simulator choices are not saved.
 
 The experience is designed to be calm, focused, mobile-friendly, and easy to navigate rather than overwhelming users with too many choices.
